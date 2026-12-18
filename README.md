@@ -1,90 +1,35 @@
-<div align="center">
+![A programmer looking across Beira Lake toward Colombo’s Lotus Tower, the World Trade Center and Altair](./colombo.svg)
 
-<img src="./assets/hero.svg" alt="Gividu Elladeniya — Full Stack Developer, Colombo Sri Lanka" width="100%" />
+# Gividu Elladeniya
 
-<br/>
+**Full-stack developer** · Colombo, Sri Lanka 🇱🇰
 
-<a href="https://elladeniyadev.vercel.app/"><img height="28" align="middle" src="https://img.shields.io/badge/Portfolio-1a1b26?style=for-the-badge&logo=vercel&logoColor=7DCFFF" alt="Portfolio" /></a>&nbsp;<a href="https://www.linkedin.com/in/gividuelladeniya/"><img height="28" align="middle" src="https://img.shields.io/badge/LinkedIn-1a1b26?style=for-the-badge&logo=linkedin&logoColor=7AA2F7" alt="LinkedIn" /></a>&nbsp;<a href="mailto:gividuelladeniya@gmail.com"><img height="28" align="middle" src="https://img.shields.io/badge/Email-1a1b26?style=for-the-badge&logo=gmail&logoColor=BB9AF7" alt="Email" /></a>&nbsp;<img src="./sri-lanka.gif" height="28" align="middle" title="Made in Sri Lanka 🇱🇰" alt="Sri Lanka" />
+[Portfolio](https://elladeniyadev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gividuelladeniya/) · [Email](mailto:gividuelladeniya@gmail.com)
 
-</div>
+<details>
+<summary>How my GitHub activity lights up Colombo</summary>
 
-<br/>
+The skyline follows Colombo time, through dawn, daylight, dusk and night. A Python script redraws it four times a day with GitHub Actions.
 
-```ts
-const gividu = {
-  location : "Colombo, Sri Lanka 🇱🇰",
-  studying : "BSc (Hons) IT @ SLIIT",
-  stack    : ["React", "Next.js", "Vue", "Spring Boot", "Node.js"],
-  data     : ["MySQL", "MongoDB"],
-  mobile   : ["Kotlin", "Android SDK"],
-  learning : ["System Design", "Cloud", "Architecture"],
-};
-```
+- Each commit from the past seven days lights two extra windows, up to 200.
+- Each public repository I own adds a building along the waterfront, excluding forks. Once the row fills up, the buildings grow taller.
+- When one of my public pull requests gets merged, fireworks appear for 48 hours.
+- The Lotus Tower changes colour every 100 contributions this year.
 
-Mostly building web apps, occasionally native Android, and lately anything that
-lets me poke at system design. Pin-worthy stuff is pinned below 👇
+</details>
 
-<br/>
+I’ve shipped six freelance websites and built a department site for Sri Lanka’s Ministry of Finance, from the Vue frontend to the Spring Boot API and Ubuntu deployment.
 
-## Tech
+At the National Insurance Trust Fund, I wrote a Python tool that spots changes in monthly spreadsheets and checks whether the rows add up to each insurer’s reported totals.
 
-<div align="center">
+## Can a restock signal a fashion trend?
 
-[![Languages](https://skillicons.dev/icons?i=js,ts,java,kotlin,python,cs,php&theme=dark)](https://skillicons.dev)
+That’s one question I explored with [OutfitIQ](https://github.com/elladeniya-dev/R26-IT-052), our final-year research project at SLIIT. I built a data collector that tracks when products disappear or come back in stock across **26 Sri Lankan fashion stores**. My [trend engine](https://github.com/elladeniya-dev/R26-IT-052/tree/develop/trend-engine) feeds those signals into a PyTorch model to forecast trends three and five days ahead.
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,vue,astro,tailwind,html,css&theme=dark)](https://skillicons.dev)
+I’m a co-first author of the paper on this work, presented at **ICAC 2026**.
 
-[![Backend](https://skillicons.dev/icons?i=spring,nodejs,express,mysql,mongodb&theme=dark)](https://skillicons.dev)
+## More things I’ve built
 
-[![Tools](https://skillicons.dev/icons?i=git,docker,linux,postman,figma,vscode&theme=dark)](https://skillicons.dev)
-
-</div>
-
-<br/>
-
-## Stats
-
-<!--
-  Note on services: github-readme-stats has been paused by its owner since Jan 2026,
-  so anything pointing at github-readme-stats.vercel.app renders a broken image.
-  The cards below use github-profile-summary-cards + streak-stats, both live and
-  token-free. Verified working before committing.
--->
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=elladeniya-dev&theme=tokyonight&hide_border=true&background=1A1B26&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7DCFFF" alt="Contribution streak" />
-
-<br/><br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=elladeniya-dev&theme=tokyonight" alt="Stats" height="200" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=elladeniya-dev&theme=tokyonight" alt="Top languages by repo" height="200" />
-
-<br/>
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=elladeniya-dev&theme=tokyonight" alt="Most committed languages" height="200" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=elladeniya-dev&theme=tokyonight&utcOffset=5.5" alt="Productive time" height="200" />
-
-<br/><br/>
-
-<img src="https://github-trophies.vercel.app/?username=elladeniya-dev&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/github-contribution-grid-snake-dark.svg" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-<sub>Built in Colombo, Sri Lanka <img src="./sri-lanka.gif" height="11" align="middle" alt="🇱🇰" /></sub>
-</div>
+- **[TeamSync](https://github.com/elladeniya-dev/teamsync-collab-platform)** · I built TeamSpace, where students can assign tasks, see deadlines on a shared calendar and manage their team. `React` `Node.js` `MongoDB`
+- **[HarmoniX](https://github.com/elladeniya-dev/music-collaboration)** · A marketplace where musicians can post jobs with reference tracks, find collaborators and share work in real time. `React` `Spring Boot`
+- **[Windows 7 portfolio](https://windows7-ui-portfolio.vercel.app/)** · Explore my work through a desktop with windows, icons and a taskbar. [Source code](https://github.com/elladeniya-dev/windows7-ui-portfolio) · `Next.js` `TypeScript`
