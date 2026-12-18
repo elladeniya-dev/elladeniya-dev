@@ -1,4 +1,4 @@
-name: Generate Snake
+name: Refresh profile activity
 
 # IMPORTANT: allow GitHub Actions to push to the repo
 permissions:
@@ -26,17 +26,53 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      # Generate snake SVGs (light + dark)
+      # Keep the folder writable by the runner after the Docker action.
+      - name: Prepare graphics folder
+        run: mkdir -p dist
+
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
           github_user_name: elladeniya-dev
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%237aa2f7&color_dots=%231a1b26,%23283457,%233d59a1,%237aa2f7,%23bb9af7
+            dist/github-contribution-grid-snake.svg?color_snake=%23d52e78&color_dots=%23eff0fa,%23c1d4ff,%238595ed,%23644cbf,%23372a80
+            dist/github-contribution-grid-snake-dark.svg?color_snake=%23ff75ac&color_dots=%23191e42,%23343573,%236553ae,%238988fa,%2344eaff
 
-      # Push generated files to output branch
-      - name: Push Snake to Output Branch
+      - name: Summarize the past year
+        uses: actions/github-script@v8
+        with:
+          script: |
+            const { user } = await github.graphql(`
+              query($login: String!) {
+                user(login: $login) {
+                  contributionsCollection {
+                    contributionCalendar {
+                      totalContributions
+                      weeks { contributionDays { contributionCount } }
+                    }
+                  }
+                }
+              }
+            `, { login: context.repo.owner })
+            const { totalContributions, weeks } = user.contributionsCollection.contributionCalendar
+            const days = weeks.flatMap(week => week.contributionDays)
+            let active = 0, streak = 0, longest = 0
+            for (const day of days) {
+              if (day.contributionCount > 0) {
+                active++
+                longest = Math.max(longest, ++streak)
+              } else {
+                streak = 0
+              }
+            }
+            const fs = require('node:fs')
+            const svg = fs.readFileSync('assets/activity.svg', 'utf8')
+              .replace('{{total}}', totalContributions.toLocaleString('en-US'))
+              .replace('{{active}}', active)
+              .replace('{{streak}}', longest + (longest === 1 ? ' day' : ' days'))
+            fs.writeFileSync('dist/activity.svg', svg)
+
+      - name: Publish profile graphics
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 44" role="img" aria-labelledby="title">
+  <title id="title">Made with coffee in Sri Lanka</title>
+  <style>
+    @keyframes rise {
+      0% { transform: translateY(1px); opacity: 0 }
+      45% { opacity: .9 }
+      100% { transform: translateY(-3px); opacity: 0 }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .steam { animation: rise 3.7s infinite }
+    }
+  </style>
+  <rect width="300" height="44" rx="10" fill="#11163d"/>
+  <g font-family="monospace" font-size="15" fill="#e5e6ff">
+    <text x="29" y="28">Made with</text>
+    <text x="156" y="28">in Sri Lanka</text>
+  </g>
+  <g transform="translate(120 3) scale(2)" shape-rendering="crispEdges">
+    <path class="steam" fill="#fedbb4" d="M2 6V4h1V2h1v3H3v1zM6 6V3h1v3z"/>
+    <path fill="#ffac83" d="M0 7h10v1h3v5h-3v1H9v1H1v-1H0zM10 9v3h2V9z"/>
+    <path fill="#fff1c8" d="M0 7h9v6H8v1H1v-1H0z"/>
+    <path fill="#63385f" d="M1 8h7v1H1z"/>
+    <path fill="#ff469c" d="M3 10h1v1h1v-1h1v2H5v1H4v-1H3z"/>
+  </g>
+</svg>

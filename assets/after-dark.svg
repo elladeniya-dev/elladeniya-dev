@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 84" role="img" aria-labelledby="title">
+  <title id="title">Colombo After Dark — lofi beats on Spotify</title>
+  <style>
+    @keyframes beat { to { transform: scaleY(.24) } }
+    @media (prefers-reduced-motion: no-preference) {
+      .meter path { animation: beat .65s ease-in-out infinite alternate }
+      .meter path:nth-child(2n) { animation-duration: .4s }
+      .meter path:nth-child(3n) { animation-delay: -.35s }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#332c80"/>
+      <stop offset=".64" stop-color="#cd5897"/>
+      <stop offset="1" stop-color="#ffbd83"/>
+    </linearGradient>
+  </defs>
+  <rect width="460" height="84" rx="14" fill="#11163d"/>
+  <g transform="translate(12 12) scale(2)" shape-rendering="crispEdges">
+    <rect width="30" height="30" fill="url(#sky)"/>
+    <path fill="#fff1c8" d="M6 4h4v1H8v1H7v3h1v1h3v1H6v-1H5V9H4V6h1V5h1zM14 3h1v1h-1zM25 7h1v1h-1z"/>
+    <path fill="#49265c" d="M0 24v-9h3v5h2v-3h3v5h8v-5h9v-4h3v6h2v5z"/>
+    <path fill="#121437" d="M0 30V19h4v4h5v-9h3v9h1v-9h3v11h7v-5h4v2h3v8z"/>
+    <path fill="#ffbcdb" d="M20 2h1v9h-1zM20 15h1v10h-1z"/>
+    <path fill="#ff479c" d="M17 10h7v3h-1v2h-1v1h-3v-1h-1v-2h-1z"/>
+    <path fill="#63efff" d="M17 12h7v1h-7zM10 16h1v1h-1zM14 18h1v1h-1zM24 21h2v1h-2zM1 21h1v1H1z"/>
+    <path fill="#ffca8e" d="M10 19h1v1h-1zM14 16h1v1h-1zM6 25h1v1H6zM23 26h2v1h-2z"/>
+  </g>
+  <g font-family="monospace">
+    <text x="90" y="36" font-size="18" font-weight="bold" fill="#fff1e4">Colombo After Dark</text>
+    <text x="90" y="59" font-size="14" fill="#c8cdfb">lofi beats · Spotify</text>
+  </g>
+  <g class="meter" transform="translate(314 57)" stroke-width="4">
+    <path stroke="#66eaff" d="M0 0v-10"/>
+    <path stroke="#80caff" d="M8 0v-22"/>
+    <path stroke="#a9a1ff" d="M16 0v-16"/>
+    <path stroke="#c78eff" d="M24 0v-30"/>
+    <path stroke="#ed79ca" d="M32 0v-20"/>
+    <path stroke="#ff8eb7" d="M40 0v-26"/>
+    <path stroke="#ffad99" d="M48 0v-12"/>
+  </g>
+  <circle cx="418" cy="42" r="23" fill="#77efc1"/>
+  <path fill="#11163d" d="M412 32v20l16-10z"/>
+</svg>
