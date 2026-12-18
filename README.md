@@ -1,35 +1,40 @@
-![A programmer looking across Beira Lake toward Colombo’s Lotus Tower, the World Trade Center and Altair](./colombo.svg)
+<img src="./colombo.svg" width="100%" alt="A pixel-art view from my desk across Beira Lake, with the Lotus Tower glowing over Colombo at night">
 
-# Gividu Elladeniya
+<h1 align="center">Ayubowan, I’m Gividu! <img src="./sri-lanka.gif" width="42" alt="Sri Lankan flag"></h1>
 
-**Full-stack developer** · Colombo, Sri Lanka 🇱🇰
+<p align="center">
+  I’m a full-stack developer in <strong>Colombo, Sri Lanka</strong>.<br>
+  I like making the web feel a little more playful. My portfolio even has a Start menu.
+</p>
 
-[Portfolio](https://elladeniyadev.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gividuelladeniya/) · [Email](mailto:gividuelladeniya@gmail.com)
+<p align="center">
+  <a href="https://elladeniyadev.vercel.app/">Portfolio</a> &nbsp; ✦ &nbsp;
+  <a href="https://www.linkedin.com/in/gividuelladeniya/">LinkedIn</a> &nbsp; ✦ &nbsp;
+  <a href="mailto:gividuelladeniya@gmail.com">Say hello</a>
+</p>
+
+<h3 align="center">On my desktop</h3>
+
+<p align="center">
+  <a href="https://windows7-ui-portfolio.vercel.app/"><img src="./assets/desktop.svg" width="144" alt="Open my Windows 7 interactive portfolio"></a>
+  <a href="https://github.com/elladeniya-dev/music-collaboration"><img src="./assets/harmonix.svg" width="144" alt="HarmoniX — find musicians to collaborate with"></a>
+  <a href="https://github.com/elladeniya-dev/R26-IT-052"><img src="./assets/outfitiq.svg" width="144" alt="OutfitIQ — forecast fashion trends in Sri Lanka"></a>
+  <a href="https://github.com/elladeniya-dev/teamsync-collab-platform"><img src="./assets/teamsync.svg" width="144" alt="TeamSync — a shared workspace for student projects"></a>
+</p>
 
 <details>
-<summary>How my GitHub activity lights up Colombo</summary>
+<summary>Peek inside the projects</summary>
 
-The skyline follows Colombo time, through dawn, daylight, dusk and night. A Python script redraws it four times a day with GitHub Actions.
-
-- Each commit from the past seven days lights two extra windows, up to 200.
-- Each public repository I own adds a building along the waterfront, excluding forks. Once the row fills up, the buildings grow taller.
-- When one of my public pull requests gets merged, fireworks appear for 48 hours.
-- The Lotus Tower changes colour every 100 contributions this year.
+- **[Windows 7](https://github.com/elladeniya-dev/windows7-ui-portfolio)** — I put my work inside a familiar desktop. Open a few windows and try the taskbar.
+- **[HarmoniX](https://github.com/elladeniya-dev/music-collaboration)** — Have a riff but need a drummer? Post a reference track and find someone to play with.
+- **[OutfitIQ](https://github.com/elladeniya-dev/R26-IT-052/tree/develop/trend-engine)** — Can a restock hint at the next fashion trend? I tracked what sold out and came back across 26 Sri Lankan stores to find out.
+- **[TeamSync](https://github.com/elladeniya-dev/teamsync-collab-platform)** — I built a space where classmates can split up the work and see everyone’s deadlines on one calendar.
 
 </details>
 
-I’ve shipped six freelance websites and built a department site for Sri Lanka’s Ministry of Finance, from the Vue frontend to the Spring Boot API and Ubuntu deployment.
+<h3 align="center">My commits are snake food</h3>
 
-At the National Insurance Trust Fund, I wrote a Python tool that spots changes in monthly spreadsheets and checks whether the rows add up to each insurer’s reported totals.
-
-## Can a restock signal a fashion trend?
-
-That’s one question I explored with [OutfitIQ](https://github.com/elladeniya-dev/R26-IT-052), our final-year research project at SLIIT. I built a data collector that tracks when products disappear or come back in stock across **26 Sri Lankan fashion stores**. My [trend engine](https://github.com/elladeniya-dev/R26-IT-052/tree/develop/trend-engine) feeds those signals into a PyTorch model to forecast trends three and five days ahead.
-
-I’m a co-first author of the paper on this work, presented at **ICAC 2026**.
-
-## More things I’ve built
-
-- **[TeamSync](https://github.com/elladeniya-dev/teamsync-collab-platform)** · I built TeamSpace, where students can assign tasks, see deadlines on a shared calendar and manage their team. `React` `Node.js` `MongoDB`
-- **[HarmoniX](https://github.com/elladeniya-dev/music-collaboration)** · A marketplace where musicians can post jobs with reference tracks, find collaborators and share work in real time. `React` `Spring Boot`
-- **[Windows 7 portfolio](https://windows7-ui-portfolio.vercel.app/)** · Explore my work through a desktop with windows, icons and a taskbar. [Source code](https://github.com/elladeniya-dev/windows7-ui-portfolio) · `Next.js` `TypeScript`
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/github-contribution-grid-snake-dark.svg">
+  <img width="100%" alt="A snake eating the squares on my GitHub contribution graph" src="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/github-contribution-grid-snake.svg">
+</picture>

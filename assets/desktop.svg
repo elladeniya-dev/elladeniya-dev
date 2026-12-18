@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 128">
+  <rect width="160" height="128" rx="12" fill="#11163d"/>
+  <g shape-rendering="crispEdges" transform="translate(32 4) scale(3)">
+    <path fill="#080d29" d="M3 6h26v17H3zM11 25h10v2H11z"/>
+    <path fill="#8b92cf" d="M13 20h6v5h3v1H10v-1h3z"/>
+    <path fill="#d8e4ff" d="M4 5h24v17H4z"/>
+    <path fill="#525d9c" d="M5 6h22v14H5z"/>
+    <path fill="#55dcff" d="M6 7h20v12H6z"/>
+    <path fill="#fff5dc" d="M8 10h2V9h3v1h2v1H8z"/>
+    <path fill="#298bbc" d="M12 16h3v-1h3v-2h3v-1h5v7H12z"/>
+    <path fill="#97ed87" d="M6 13h5v1h4v1h3v1h3v1h5v2H6z"/>
+    <path fill="#4eb39e" d="M6 16h6v1h4v1h4v1H6z"/>
+    <path fill="#5e65a1" d="M24 20h2v1h-2zM14 22h4v1h-4z"/>
+    <path fill="#55dcff" d="M1 1h1v3H1zM0 2h3v1H0zM29 24h1v1h-1z"/>
+  </g>
+  <text x="80" y="102" text-anchor="middle" font-family="monospace" font-size="16" font-weight="bold" fill="#fff">Windows 7</text>
+  <text x="80" y="118" text-anchor="middle" font-family="monospace" font-size="11" fill="#73e5ff">Portfolio</text>
+</svg>
