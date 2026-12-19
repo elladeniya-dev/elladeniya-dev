@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 82" role="img" aria-labelledby="title">
+  <title id="title">GitHub activity over the past year</title>
+  <rect width="480" height="82" rx="12" fill="#11163d"/>
+  <path stroke="#383c70" d="M160 15v42m160-42v42"/>
+  <g font-family="monospace" text-anchor="middle">
+    <g font-size="21" font-weight="bold">
+      <text x="80" y="30" fill="#6fe9ff">2,050</text>
+      <text x="240" y="30" fill="#c0a7ff">267</text>
+      <text x="400" y="30" fill="#ff8eb7">83 days</text>
+    </g>
+    <g font-size="14" fill="#f3efff">
+      <text x="80" y="51">Contributions</text>
+      <text x="240" y="51">Active days</text>
+      <text x="400" y="51">Longest streak</text>
+    </g>
+    <text x="240" y="72" font-size="11" letter-spacing="2" fill="#b6bee8">PAST 12 MONTHS</text>
+  </g>
+</svg>
