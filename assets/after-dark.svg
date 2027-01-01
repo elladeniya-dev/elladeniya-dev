@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 84" role="img" aria-labelledby="title">
-  <title id="title">Colombo After Dark — lofi beats on Spotify</title>
+  <title id="title">Colombo After Dark — Gividu’s Spotify profile</title>
   <style>
     @keyframes beat { to { transform: scaleY(.24) } }
     @media (prefers-reduced-motion: no-preference) {
@@ -28,7 +28,7 @@
   </g>
   <g font-family="monospace">
     <text x="90" y="36" font-size="18" font-weight="bold" fill="#fff1e4">Colombo After Dark</text>
-    <text x="90" y="59" font-size="14" fill="#c8cdfb">lofi beats · Spotify</text>
+    <text x="90" y="59" font-size="14" fill="#c8cdfb">Find me on Spotify</text>
   </g>
   <g class="meter" transform="translate(314 57)" stroke-width="4">
     <path stroke="#66eaff" d="M0 0v-10"/>
@@ -40,5 +40,5 @@
     <path stroke="#ffad99" d="M48 0v-12"/>
   </g>
   <circle cx="418" cy="42" r="23" fill="#77efc1"/>
-  <path fill="#11163d" d="M412 32v20l16-10z"/>
+  <path fill="none" stroke="#11163d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" d="M410 50l16-16m-14 0h14v14"/>
 </svg>
