@@ -20,38 +20,6 @@
 
 <br>
 
-<!-- 2. SELECTED WORK (2x2 BENTO GRID) -->
-<h3 align="center">Selected Work</h3>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Project One</strong> &nbsp;·&nbsp; <a href="#">Live ↗</a><br>
-      <sub>One-line description of the problem it solves and what makes it sharp.</sub><br><br>
-      <code>Next.js</code> <code>TypeScript</code> <code>MySQL</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Project Two</strong> &nbsp;·&nbsp; <a href="#">Repo ↗</a><br>
-      <sub>One-line description of the problem it solves and what makes it sharp.</sub><br><br>
-      <code>Flutter</code> <code>Firebase</code> <code>MapLibre</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Project Three</strong> &nbsp;·&nbsp; <a href="#">Repo ↗</a><br>
-      <sub>One-line description of the problem it solves and what makes it sharp.</sub><br><br>
-      <code>Python</code> <code>PySide6</code> <code>SQLite</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Project Four</strong> &nbsp;·&nbsp; <a href="#">Live ↗</a><br>
-      <sub>One-line description of the problem it solves and what makes it sharp.</sub><br><br>
-      <code>Spring Boot</code> <code>React</code> <code>Docker</code>
-    </td>
-  </tr>
-</table>
-
-<br>
-
 <!-- 3. SIDE-BY-SIDE CARDS (SPOTIFY + ACTIVITY) -->
 <p align="center">
   <img src="https://raw.githubusercontent.com/elladeniya-dev/elladeniya-dev/output/activity.svg" width="48%" alt="GitHub Activity">
